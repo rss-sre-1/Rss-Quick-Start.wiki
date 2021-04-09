@@ -1,6 +1,6 @@
 Incident Management Page with Evaluation Service and Frontend Service.
 
-### Links/Outline
+## Links/Outline
 - [Summary](https://github.com/rss-sre-1/Rss-Quick-Start/wiki/Incident-Management#Summary)
 - [Incident Management](https://github.com/rss-sre-1/Rss-Quick-Start/wiki/Incident-Management#IncidentManagement)
 - [Evaluation Service](https://github.com/rss-sre-1/Rss-Quick-Start/wiki/Incident-Management#Evaluation)
@@ -8,15 +8,15 @@ Incident Management Page with Evaluation Service and Frontend Service.
 - [Terraform & Misc.](https://github.com/rss-sre-1/Rss-Quick-Start/wiki/Incident-Management#Misc)
 
 <a id="Summary" class="anchor"></a>
-### Summary
+## Summary
 Summary goes here.
 
 <a id="IncidentManagement" class="anchor"></a>
-### Incident Management
+## Incident Management
 Incident Management goes here.
 
 <a id="Evaluation" class="anchor"></a>
-### Evaluation Service
+## Evaluation Service
 
 #### Implementing Evaluation Service ####
 
@@ -30,7 +30,7 @@ Incident Management goes here.
 * Create fluentd configmap
   * kubectl create configmap -n rss-evaluation rss-evaluation-fluent-conf --from-file fluent.conf
 
-#### Description/Implemented Features ####
+#### Implemented Changes ####
 * Converted the H2 database to Postgres
 * Added logback and fluentd dependencies to the service
 * Created a canary deployment manifest
@@ -43,7 +43,7 @@ Incident Management goes here.
 * Exception Handling
 
 <a id="Frontend" class="anchor"></a>
-### Frontend Service
+## Frontend Service
 #### Implementing Frontend Service ####
 * Clone the rss-frontend repository
 * Create a namespace called rss-frontend
@@ -55,5 +55,5 @@ Incident Management goes here.
 * Restored reward.png image from previous commit in original repository
 
 <a id="Misc" class="anchor"></a>
-### Terraform
+## Terraform
 Terraform goes here.
