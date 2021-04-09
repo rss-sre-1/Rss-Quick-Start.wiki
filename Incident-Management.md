@@ -51,6 +51,9 @@ Incident Management goes here.
 * Apply the rss-frontend manifests (manifests are in a folder called rss-frontend-manifests)
   * service, ingress, deployment
 
+#### Implemented Changes ####
+* Restored reward.png image from previous commit in original repository
+
 <a id="Misc" class="anchor"></a>
 ### Terraform
 Terraform goes here.
