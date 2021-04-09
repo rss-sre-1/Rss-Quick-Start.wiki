@@ -7,35 +7,22 @@ Incident Management Page with Evaluation Service and Frontend Service.
 - [Frontend Service](https://github.com/rss-sre-1/Rss-Quick-Start/wiki/Incident-Management#Frontend)
 - [Terraform & Misc.](https://github.com/rss-sre-1/Rss-Quick-Start/wiki/Incident-Management#Misc)
 
-<br /><a id="Summary" class="anchor"></a>
-<h3>Summary</h3>
+<a id="Summary" class="anchor"></a>
+### Summary
 Summary goes here.
 
-
-<br /><a id="IncidentManagement" class="anchor"></a>
-<h3>Incident Management</h3>
+<a id="IncidentManagement" class="anchor"></a>
+### Incident Management
 Incident Management goes here.
 
-
-
-
-<br /><a id="Evaluation" class="anchor"></a>
-<h3>Evaluation Service</h3>
+<a id="Evaluation" class="anchor"></a>
+### Evaluation Service
 Evaluation Service goes here.
 
-
-
-
-<br /><a id="Frontend" class="anchor"></a>
-<h3>Frontend Service</h3>
+<a id="Frontend" class="anchor"></a>
+### Frontend Service
 Frontend Service goes here.
 
-
-
-
-<br /><a id="Misc" class="anchor"></a>
-<h3>Terraform</h3>
+<a id="Misc" class="anchor"></a>
+### Terraform
 Terraform goes here.
-
-
-
