@@ -9,7 +9,7 @@ Incident Management Page with Evaluation Service and Frontend Service.
 
 <a id="Summary" class="anchor"></a>
 ## Summary
-Incident management is the process used by DevOps and IT Operations teams to respond to an unplanned event or service interruption and restore the service to its operational state. Our incident management team is in charge of this process. We have created templates for incident reports and incident postmortem analyses, directed others on how to deal with incidents, and kept track of all problematic events and happenings. We were also in charge of the deployment of the rss-evaluation and rss-frontend services.
+Incident management is the process used by DevOps and IT Operations teams to respond to an unplanned event or service interruption and restore the service to its operational state. Our incident management team is in charge of this process. We have created templates for incident reports and incident postmortem analyses, direct others on how to deal with incidents, and keep track of all problematic events and happenings. We are also in charge of the deployment of the rss-evaluation and rss-frontend services.
 * Team Leader: Jonathan Schmitz
 * Team Members: Justin Cabrera, Robert Moody, Jared Malkin
 
