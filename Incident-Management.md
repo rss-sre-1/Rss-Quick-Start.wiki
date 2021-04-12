@@ -5,7 +5,7 @@ Incident Management Page with Evaluation Service and Frontend Service.
 - [Incident Management](https://github.com/rss-sre-1/Rss-Quick-Start/wiki/Incident-Management#IncidentManagement)
 - [Evaluation Service](https://github.com/rss-sre-1/Rss-Quick-Start/wiki/Incident-Management#Evaluation)
 - [Frontend Service](https://github.com/rss-sre-1/Rss-Quick-Start/wiki/Incident-Management#Frontend)
-- [Terraform & Misc.](https://github.com/rss-sre-1/Rss-Quick-Start/wiki/Incident-Management#Misc)
+- [Terraform & Misc.](#Misc)
 
 <a id="Summary" class="anchor"></a>
 ## Summary
