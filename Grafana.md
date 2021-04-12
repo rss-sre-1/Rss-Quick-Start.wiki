@@ -1,4 +1,4 @@
-# Install Grafana helmchart with [values.yaml](https://github.com/rss-sre-1/rss-cart-service/blob/dev/grafana/grafana-values.yaml)
+## Install Grafana helmchart with [values.yaml](https://github.com/rss-sre-1/rss-cart-service/blob/dev/grafana/grafana-values.yaml)
 ```
 helm repo add grafana https://grafana.github.io/helm-charts
 help repo update
