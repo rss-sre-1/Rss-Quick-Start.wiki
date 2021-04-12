@@ -24,7 +24,7 @@ The Incident Management process is a set of procedures or actions taken to respo
     * Investigate the type, cause, and possible solutions for resolving the incident
     * Appropriate remediation steps should be taken (i.e. lessening the damage done)
 4. Resolution and Recovery
-    * Eliminating threats of issues
+    * Ensuring that incident is resolved
     * Restoring systems to full functioning
 5. Incident Closure
     * Providing a report or retrospective to teams (Postmortem analysis)
