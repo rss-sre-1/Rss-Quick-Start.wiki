@@ -13,7 +13,21 @@ Summary goes here.
 
 <a id="IncidentManagement" class="anchor"></a>
 ## Incident Management
-Incident Management goes here.
+The Incident Management process is a set of procedures or actions taken to respond to and resolve an incident.
+#### Steps
+1. Incident Identification, Logging, and Categorization
+    * Once identified, an incident is logged and then categorized.
+2. Incident Notification and Escalation
+    * All relevant people (customers, stakeholders, developers) should be notified
+    * Depending on the category, an incident may need to be escalated to the proper people
+3. Investigation and Diagnosis
+    * Investigate the type, cause, and possible solutions for resolving the incident
+    * Appropriate remediation steps should be taken (i.e. lessening the damage done)
+4. Resolution and Recovery
+    * Eliminating threats and root causes of issues
+    * Restoring systems to full functioning
+5. Incident Closure
+    * Providing a report or retrospective to teams (Postmortem analysis)
 
 <a id="Evaluation" class="anchor"></a>
 ## Evaluation Service
