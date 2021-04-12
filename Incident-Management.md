@@ -29,6 +29,15 @@ The Incident Management process is a set of procedures or actions taken to respo
 5. Incident Closure
     * Providing a report or retrospective to teams (Postmortem analysis)
 
+#### Related Topics
+* Problem Management
+  * Finding a permanent solution to prevent the recurrence of an incident
+  * Proactive. Attempt to find the underlying cause of incidents before they occur.
+* Postmortem Analysis
+  * Report that is completed after incident closure
+  * Should include what went wrong (should be fixed) and what went well (should be repeated)
+  * Includes list of action items with the name of the person responsible as well as a timestamp
+
 <a id="Evaluation" class="anchor"></a>
 ## Evaluation Service
 
